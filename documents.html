@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мои документы — Шабл</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app"><nav class="side"><a href="home.html" style="text-decoration:none;color:inherit"><div class="logo"><i>Ш</i>Шабл</div></a><a class="btn" href="new-document.html" style="margin-bottom:12px">+ Новый документ</a><a class="nav" href="home.html">Главная</a><a class="nav on" href="documents.html">Мои документы</a><a class="nav" href="templates.html">Шаблоны</a><a class="nav" href="trash.html">Корзина</a><div class="sp"></div><a class="nav user" href="profile.html"><i></i><span data-user>Анна Смирнова</span></a></nav><main class="main"><div class="top"><h1>Мои документы</h1><form action="documents.html"><input class="in" type="search" name="q" placeholder="Поиск по документам" aria-label="Поиск по документам"></form></div><div class="chips"><button class="chip on" data-f="Все">Все</button><button class="chip" data-f="Курсовая">Курсовая</button><button class="chip" data-f="Договор">Договор</button><button class="chip" data-f="Реферат">Реферат</button><button class="chip" data-f="Отчёт">Отчёт</button></div><div class="card tw"><table><thead><tr><th>Название</th><th>Тип</th><th>Изменён</th><th>Статус</th><th><span class="sr">Действия</span></th></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="sub" style="padding:18px" hidden>Ничего не найдено. Создайте документ кнопкой слева.</div></div></main></div>
+<script src="script.js"></script>
+</body>
+</html>

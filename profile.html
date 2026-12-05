@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Личный кабинет — Шабл</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app"><nav class="side"><a href="home.html" style="text-decoration:none;color:inherit"><div class="logo"><i>Ш</i>Шабл</div></a><a class="btn" href="new-document.html" style="margin-bottom:12px">+ Новый документ</a><a class="nav" href="home.html">Главная</a><a class="nav" href="documents.html">Мои документы</a><a class="nav" href="templates.html">Шаблоны</a><a class="nav" href="trash.html">Корзина</a><div class="sp"></div><a class="nav user on" href="profile.html"><i></i><span data-user>Анна Смирнова</span></a></nav><main class="main"><div class="top"><h1>Личный кабинет</h1></div><div class="two"><form class="card stack" id="pf"><strong>Личные данные</strong><div class="who"><div class="av" data-av>А</div><div><strong data-user>Анна Смирнова</strong><div class="sub" data-email>anna@mail.ru</div></div></div><label class="f">Имя<input class="in" name="uname" type="text" value="" required></label><label class="f">Эл. почта<input class="in" name="email" type="email" value="" required></label><label class="f">Телефон<input class="in" name="phone" type="tel"></label><button class="btn" style="align-self:flex-start">Сохранить</button></form>
+<div class="stack"><section class="card stack"><div class="top"><strong>Тариф</strong><span class="tag">Бесплатный</span></div><div class="sub">Создано документов: <span id="cnt">7</span> из 10</div><div class="bar"><i id="bar"></i></div><button class="btn">Перейти на Про</button></section>
+<section class="card stack"><strong>Безопасность</strong><div class="sub">Пароль изменён 2 месяца назад</div><button class="btn o">Сменить пароль</button><a class="btn o" href="index.html">Выйти из аккаунта</a></section></div></div></main></div>
+<script src="script.js"></script>
+</body>
+</html>

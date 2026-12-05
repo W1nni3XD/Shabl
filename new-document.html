@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новый документ — Шабл</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app"><nav class="side"><a href="home.html" style="text-decoration:none;color:inherit"><div class="logo"><i>Ш</i>Шабл</div></a><a class="btn" href="new-document.html" style="margin-bottom:12px">+ Новый документ</a><a class="nav" href="home.html">Главная</a><a class="nav" href="documents.html">Мои документы</a><a class="nav" href="templates.html">Шаблоны</a><a class="nav" href="trash.html">Корзина</a><div class="sp"></div><a class="nav user" href="profile.html"><i></i><span data-user>Анна Смирнова</span></a></nav><main class="main"><div class="top"><h1>Новый документ</h1></div><form id="nf" class="card stack" style="max-width:720px">
+<div class="opts" role="radiogroup" aria-label="Способ создания"><label class="opt"><input type="radio" name="mode" value="ai" checked><span><b>С ИИ по шаблону</b>ИИ соберёт черновик по вашим ответам</span></label><label class="opt"><input type="radio" name="mode" value="blank"><span><b>Пустой документ</b>Пишите сами, ИИ можно включить позже</span></label></div>
+<fieldset class="st2" id="m-ai"><label class="f">Шаблон<select class="in" name="tpl"><option>Курсовая работа (ГОСТ)</option><option>Реферат</option><option>Доклад</option><option>Отчёт по практике</option><option>Договор оказания услуг</option><option>Акт выполненных работ</option><option>Заявление</option><option>Доверенность</option><option>Резюме</option><option>Сопроводительное письмо</option><option>Бизнес-план</option><option>Протокол собрания</option></select></label><label class="f">Тема<input class="in" name="topic" placeholder="Например: Digital-маркетинг для малого бизнеса"></label><label class="f">Объём<select class="in" name="vol"><option value="10">около 10 страниц</option><option value="20" selected>около 20 страниц</option><option value="30">около 30 страниц</option><option value="40">около 40 страниц</option></select></label>
+<div class="stack" style="gap:10px"><label class="chk"><input type="checkbox" name="titul" checked>Титульный лист</label><label class="chk"><input type="checkbox" name="lit" checked>Список литературы</label></div><label class="f">Пожелания<textarea class="in" name="wish" placeholder="Например: добавить таблицу с анализом конкурентов, писать простым языком"></textarea></label></fieldset>
+<fieldset class="st2" id="m-blank" hidden disabled><label class="f">Название<input class="in" name="docname" placeholder="Без названия"></label><label class="chk"><input type="checkbox" name="ai">Включить ИИ-ассистента (можно переключить в редакторе)</label></fieldset>
+<div class="row"><a class="btn o" href="home.html" style="flex:0 0 120px">Отмена</a><button class="btn" name="go">Создать с ИИ</button></div></form></main></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Главная — Шабл</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app"><nav class="side"><a href="home.html" style="text-decoration:none;color:inherit"><div class="logo"><i>Ш</i>Шабл</div></a><a class="btn" href="new-document.html" style="margin-bottom:12px">+ Новый документ</a><a class="nav on" href="home.html">Главная</a><a class="nav" href="documents.html">Мои документы</a><a class="nav" href="templates.html">Шаблоны</a><a class="nav" href="trash.html">Корзина</a><div class="sp"></div><a class="nav user" href="profile.html"><i></i><span data-user>Анна Смирнова</span></a></nav><main class="main"><div class="top"><h1>Добрый день, <span data-first>Анна</span></h1><form action="documents.html"><input class="in" type="search" name="q" placeholder="Поиск по документам" aria-label="Поиск по документам"></form></div>
+<form action="new-document.html" class="card" style="display:flex;flex-direction:column;gap:14px"><strong>Что нужно создать?</strong><textarea class="in" name="topic" style="height:72px" aria-label="Тема документа" placeholder="Например: «Курсовая по маркетингу, 30 страниц, ГОСТ, с титульным листом»"></textarea><div class="top"><div class="chips"><a class="chip s" href="new-document.html#Реферат" style="text-decoration:none">Реферат</a><a class="chip s" href="new-document.html#Отчёт по практике" style="text-decoration:none">Отчёт по практике</a></div><div class="row"><a class="btn o" href="new-document.html#blank">Пустой документ</a><button class="btn">Создать с ИИ</button></div></div></form>
+<section><h3 class="t">Популярные шаблоны</h3><div class="grid"><a class="card tpl" href="new-document.html#%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%28%D0%93%D0%9E%D0%A1%D0%A2%29" data-cat="Учёба"><b>ГОСТ</b><strong>Курсовая работа</strong><span>Титул и оглавление</span></a><a class="card tpl" href="new-document.html#%D0%A0%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82" data-cat="Учёба"><b>Р</b><strong>Реферат</strong><span>Введение, главы, вывод</span></a><a class="card tpl" href="new-document.html#%D0%94%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4" data-cat="Учёба"><b>Д</b><strong>Доклад</strong><span>Тезисы и выводы</span></a><a class="card tpl" href="new-document.html#%D0%9E%D1%82%D1%87%D1%91%D1%82%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B5" data-cat="Учёба"><b>О</b><strong>Отчёт по практике</strong><span>Структура по ГОСТ</span></a></div></section>
+<section><h3 class="t">Недавние</h3><div class="card tw"><table><tbody id="recent"></tbody></table></div></section></main></div>
+<script src="script.js"></script>
+</body>
+</html>
